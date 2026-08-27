@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caravan Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Caravan Store</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav_home"></a></li>
+
+
+                    <li class="nav-item"><a class="nav-link active" href="about.html" data-i18n="nav_about"></a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html" data-i18n="nav_contact"></a></li>
+                </ul>
+                <div class="d-flex">
+                    <a href="#" id="lang-toggle" class="btn btn-sm btn-outline-primary ms-2"><i
+                            class="fas fa-globe"></i> <span data-i18n="nav_lang_toggle"></span></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-light py-5 text-center">
+        <div class="container">
+            <h1 data-i18n="about_title"></h1>
+            <p class="text-muted" data-i18n="about_subtitle"></p>
+        </div>
+    </div>
+
+    <!-- About Content -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4" data-i18n="about_content_title"></h2>
+                    <p data-i18n="about_content_p1"></p>
+                    <p data-i18n="about_content_p2"></p>
+                    <p data-i18n="about_content_p3"></p>
+
+                </div>
+                <div class="col-lg-6">
+                    <img src="./assets/store.webp" class="img-fluid rounded shadow-lg" alt="About Us">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="why_choose_us"></h2>
+            </div>
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded shadow-sm h-100">
+                        <i class="fas fa-certificate fa-3x text-primary mb-3"></i>
+                        <h5 data-i18n="why_us_title_1"></h5> <!-- Hardcoded for now or add to trans -->
+                        <p class="text-muted" data-i18n="why_us_desc_1"></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded shadow-sm h-100">
+                        <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                        <h5 data-i18n="why_us_title_2"></h5>
+                        <p class="text-muted" data-i18n="why_us_desc_2"></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 bg-white rounded shadow-sm h-100">
+                        <i class="fas fa-shekel-sign fa-3x text-primary mb-3"></i>
+                        <h5 data-i18n="why_us_title_3"></h5>
+                        <p class="text-muted" data-i18n="why_us_desc_3"></p>
+                    </div>
+                </div>
+                <!-- ... -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Caravan Store</h5>
+                    <p data-i18n="footer_desc"></p>
+                </div>
+                <div class="col-md-4">
+                    <h5 data-i18n="footer_links"></h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" data-i18n="nav_home"></a></li>
+
+                        <li><a href="contact.html" data-i18n="nav_contact"></a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 data-i18n="footer_contact"></h5>
+                    <p><i class="fas fa-map-marker-alt ms-2"></i> <span data-i18n="contact_address_val"></span></p>
+                    <p><i class="fas fa-phone ms-2"></i> 09-865-4567</p>
+                    <p><i class="fas fa-envelope ms-2"></i> info@carvan.co.il</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p> &copy; <span id="currentYear"></span>
+                    <span data-i18n="footer_copyright"></span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

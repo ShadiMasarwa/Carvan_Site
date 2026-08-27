@@ -1,0 +1,336 @@
+/* Google Fonts - Tajawal (Arabic/Hebrew/Latin) */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap');
+
+:root {
+    --primary-color: #b08d55;
+    --primary-hover: #967035;
+    --secondary-color: #2c3e50;
+    --accent-color: #e67e22;
+    --light-bg: #fdfdfd;
+    --dark-text: #1a1a1a;
+    --light-text: #ffffff;
+    --border-color: rgba(255, 255, 255, 0.3);
+    --font-main: 'Tajawal', sans-serif;
+    --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    --hover-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.25);
+
+    /* Glass Vars */
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.18);
+    --glass-blur: blur(10px);
+}
+
+body {
+    font-family: var(--font-main);
+    /* Gradient Background for Glass Effect */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    color: var(--dark-text);
+    overflow-x: hidden;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Glass Utility */
+.glass,
+.navbar,
+.card-custom,
+.dropdown-menu,
+footer,
+.bg-white,
+.p-4 {
+    background: var(--glass-bg) !important;
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: var(--glass-border);
+    box-shadow: var(--card-shadow);
+}
+
+/* Navbar */
+.navbar {
+    padding: 1rem 0;
+    margin-bottom: 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--primary-color) !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: var(--dark-text) !important;
+    font-weight: 500;
+    margin: 0 10px;
+    position: relative;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Active Link Indicator */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(176, 141, 85, 0.4);
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    /* Subtle fill */
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    padding: 100px 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+/* .hero-overlay {
+    background: rgba(0, 0, 0, 0.1);
+    /* Darker for contrast */
+/* position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    backdrop-filter: blur(3px);
+    /* Subtle blur on bg image */
+*/ .hero-content {
+    position: relative;
+    z-index: 2;
+
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 1);
+}
+
+/* Custom Card (Glass) */
+.card-custom {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.4) !important;
+    /* Lighter on hover */
+    box-shadow: var(--hover-shadow);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Forms (Glass Input) */
+.form-control {
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 0 3px rgba(176, 141, 85, 0.25);
+    border-color: var(--primary-color);
+}
+
+/* Footer (Darker Glass) */
+/* Footer (Smooth Glass) */
+footer {
+    background: rgba(255, 255, 255, 0.15) !important;
+    /* Lighter, subtle glass */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.05);
+    /* Soft shadow upwards */
+    color: var(--dark-text);
+    /* Dark text for contrast on light glass */
+    padding: 80px 0 30px;
+    margin-top: 80px;
+}
+
+footer h5 {
+    color: var(--primary-color);
+    font-weight: 800;
+    /* Bolder */
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+footer p,
+footer li {
+    font-weight: 500;
+    color: #4a4a4a;
+    /* Dark gray */
+}
+
+footer a {
+    color: #4a4a4a;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--primary-color);
+    padding-right: 5px;
+    /* Subtle movement */
+    text-decoration: none;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    /* Subtle divider */
+    text-align: center;
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
+/* Utility */
+.section-padding {
+    padding: 80px 0;
+}
+
+/* Remove default Bootstrap backgrounds to let glass shine */
+.bg-light {
+    background-color: transparent !important;
+}
+
+.bg-white {
+    background: var(--glass-bg) !important;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    color: var(--dark-text);
+    margin-bottom: 15px;
+}
+
+.section-title p {
+    color: #4a4a4a;
+    /* Darker for glass contrast */
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.dropdown-item {
+    border-radius: 5px;
+    padding: 8px 15px;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(176, 141, 85, 0.2);
+    color: var(--primary-color);
+}
+
+#currentYear {
+    font-weight: bold;
+    color: var(--accent-color);
+}
